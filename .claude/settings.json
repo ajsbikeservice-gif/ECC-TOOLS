@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(./songs/*/locked/**)",
+      "Write(./songs/*/locked/**)"
+    ]
+  }
+}
